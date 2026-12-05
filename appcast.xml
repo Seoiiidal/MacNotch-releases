@@ -3,6 +3,22 @@
     <channel>
         <title>Dimple</title>
         <item>
+            <title>2.4.0</title>
+            <pubDate>Sat, 05 Dec 2026 16:35:58 +0900</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>2040001</sparkle:version>
+            <sparkle:shortVersionString>2.4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul><h3>V2.4.0 Beta1 — 가볍게 · 디자인 통일 준비** (2026-12-05)</h3><p><b>개선</b></p><li>쉬는 동안 덜 깨어나요 — 노치 시계는 재생 · 타이머 · 녹음 · 다운로드 · 펼친 노치가 있을 때만 1초마다, 아닐 때는 30초마다(분 · 반 분 경계) 돌고, 노치에 뜰 것이 바뀌면 바로 깨어나요</li><li>음악 보조 확인은 MediaRemote가 동작하고 브라우저 재생이 아니면 3초 → 30초, 권한 확인은 모두 허용한 뒤 5초 → 30초</li><li>설정은 바꿀 때마다가 아니라 0.25초 모아서 저장하고, 전체 반영도 0.05초 모아서 한 번 — 슬라이더를 끌 때 덜 버벅여요</li><li>글래스 Bag 위젯 칸 블러를 칸마다 그리지 않고 칸 모양을 합친 한 장으로(칸 6개면 7장 → 2장)</li><li>흐린 앨범 배경은 곡이 바뀔 때 한 번 작게 흐려 둔 그림을 늘려 쓰고, 가사 줄은 블러 대신 거리별 진하기 3단계로</li><li>앨범 아트를 화면에 쓰는 크기(긴 변 512px)로 풀고, 같은 그림이면 다시 풀지 않아요</li><li>녹음 점이 깜빡이지 않고 가만히 있어요 (발광 제거)</li><li>미리보기 규칙 하나로 — 설정 › 모양 · Bag · 위젯에서 바꾸면 바뀐 곳을 보여 주고 마지막 변경 3초 뒤 접어요. 포인터가 위에 있으면 나갈 때까지, VoiceOver가 켜져 있으면 탭을 옮기거나 창을 닫을 때까지 열어 둬요</li><li>VoiceOver가 설정의 스위치 · 메뉴 이름을 읽어요. 키보드로 움직일 때 포커스 링이 다시 보여요</li><li>새로 설치하면 클립보드 위젯은 꺼진 채로 시작해요 (켜 두면 1초마다 복사를 확인해서) — 기존 설정은 그대로</li><p><b>버그 수정</b></p><li>설정 › 동작 › &#x27;노치 위 제스처&#x27;를 끄면 마우스를 올려 여는 퀵픽 · Bag까지 꺼지던 문제 — 이제 트랙패드 제스처만 꺼져요</li></ul>]]></description>
+            <enclosure url="https://github.com/Seoiiidal/Dimple/releases/download/v2.4.0-b1/Dimple-2.4.0-b1.zip" length="12631238" type="application/octet-stream" sparkle:edSignature="kSO2TIxPnGfBlPGyAZU+f+zbd1zARHLmewivOn1eEb1Ue1eyv8FfoecCOlpX413EDJwc2jrsiHu/K6ODD7DhAQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/Seoiiidal/Dimple/releases/download/v2.4.0-b1/Dimple2040001-2030099.delta" sparkle:deltaFrom="2030099" length="637422" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="ko,Base" sparkle:edSignature="ObmtTN8mcttWH7Y4QXq+MA6mzPPMjZHzKZbg0qYKREqUPPBipEJrT4hwxpUuwfuqqVStGJD1p+dSb0El7FM/BQ=="/>
+                <enclosure url="https://github.com/Seoiiidal/Dimple/releases/download/v2.4.0-b1/Dimple2040001-2030012.delta" sparkle:deltaFrom="2030012" length="642234" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="ko,Base" sparkle:edSignature="bZ8MIQG+H8aNjFDLh6vdBgJIeUyarGjFOsxFj0qLAP2SwBjAJlNYd30Mg5zVK30tcV0mFOQmkejdJyxyD+IsBg=="/>
+                <enclosure url="https://github.com/Seoiiidal/Dimple/releases/download/v2.4.0-b1/Dimple2040001-2030011.delta" sparkle:deltaFrom="2030011" length="642394" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="ko,Base" sparkle:edSignature="S+1+noPbk2EFFUo9Z06QWpwFvaPr2UJFyLMReah5I8Lg841etEEiH3MaMbyKf0QjC64XgrF81E/LOLqyyDF4Bw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>2.3.0</title>
             <pubDate>Sat, 05 Dec 2026 15:29:04 +0900</pubDate>
             <sparkle:version>2030099</sparkle:version>
