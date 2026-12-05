@@ -4,6 +4,21 @@
         <title>Dimple</title>
         <item>
             <title>2.3.0</title>
+            <pubDate>Sat, 05 Dec 2026 15:29:04 +0900</pubDate>
+            <sparkle:version>2030099</sparkle:version>
+            <sparkle:shortVersionString>2.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul><p><b>&gt; 정식 2.2.2에서 바뀐 점이에요.</b></p><p><b>새 기능</b></p><li>**다이나믹 아일랜드 표시 방식** (설정 › 모양 › 표시 방식) — 노치 없는 화면(외장 모니터 · 노치 없는 Mac)에서 화면 위에 살짝 떠 있는 알약이에요. Apple처럼 내용 폭만큼만 늘어나고, 앨범 아트는 알약 곡선에 맞춘 원형이에요. 다이나믹 아일랜드가 있는 Mac은 &#x27;시스템 아일랜드와 겹치는 표시 숨기기&#x27;로 음악 · iPhone 표시를 시스템에 맡길 수 있어요</li><li>**드롭 액션** (설정 › 파일 › 노치) — 파일을 노치로 끌면 AirDrop · 트레이 · 공유 아래에 압축 · 이미지 형식 바꾸기 · PDF 합치기 칸이 더 나와요. 결과는 원본 옆에 새 파일로</li><li>**놓친 알림 모아 보기** — 전체 화면이나 화면이 꺼진 동안 지나간 다운로드 · 회의 · 할 일 · 배터리 알림을 돌아왔을 때 한 번에 보여 줘요</li><li>**녹음 음질** (설정 › 도구 › 녹음) — 고음질(지금까지와 같음) · 균형 · 음성 · 회의 · 최소, 세부 설정에서 샘플레이트 · 스테레오/모노 · 음질을 직접. 1시간에 약 몇 MB인지 바로 보여 줘요</li><li>**글래스모피즘 테마** — 글래스 옆에 하나 더. 늘 서리 유리처럼 흐리고 옅은 흰 막과 얇은 테두리가 있어요</li><li>노치와 다이나믹 아일랜드가 크기(대기 · 라이브 액티비티 · 퀵픽)를 따로 기억해요</li><li>설정 › 모양에서 색 · 글래스 · 크기를 바꾸면 Bag이나 퀵픽을 위에 바로 보여 주고, 3초 동안 더 바꾸지 않으면 접혀요</li><p><b>개선</b></p><li>**디자인 규칙 하나로** — 안쪽 모서리 = 바깥 모서리 − 그 사이 여백이라 곡선 어디서나 간격이 같아요. Bag 28 → 위젯 칸 12 → 칸 안 4, 퀵픽 24 → 아이콘 타일 8, 설정 카드도 12. 버튼 · 칩 · 값 상자 · 입력칸은 모두 캡슐이고, 차이가 없던 &#x27;둥근 버튼&#x27; 스위치는 없앴어요</li><li>라이브 액티비티 &#x27;너비&#x27;를 0까지 줄일 수 있어요</li><li>가상 노치 — &#x27;늘 보이기&#x27;를 꺼도 위 가운데에 마우스를 대면 나타나 그대로 쓸 수 있어요. 높이 12~64 · 너비 최대 360, 좌우 위치도 옮길 수 있어요</li><li>다이나믹 아일랜드를 쓰는 동안 설정 문구가 &#x27;노치&#x27; 대신 &#x27;아일랜드&#x27;로 바뀌어요</li><li>팬 &#x27;최대&#x27;는 &#x27;자동&#x27;을 고를 때까지 유지돼요 (95°C를 넘으면 자동)</li><li>글래스의 Bag 위젯 칸은 설정한 투명도보다 조금 더 흐리게 받쳐 내용이 잘 읽혀요</li><li>비 소식 첫 알림이 6시간 전이에요 (그다음 1시간 · 30분 전)</li><li>녹음 옆 같은 이름 .json은 일시정지한 녹음에만 생겨요</li><li>마우스 스크롤 방향 따로 — 스크롤 모양 대신 트랙패드에 손가락이 닿았는지로 구분해요. Logi Options+를 쓰는 로지텍 마우스를 위한 변경이에요</li><li>가볍게 — 노치에서 먼 마우스 움직임은 바로 넘기고, 재생 바는 화면 주사율 대신 24fps, 파형 · 가사 채움은 40fps로 그려요. 멈춘 동안 한 줄 가사는 쉬고, Bag · 설정 창을 닫으면 메모리를 macOS에 돌려주고, 입력이 60초 없으면 메뉴 막대 캐릭터가 쉬어요</li><p><b>버그 수정</b></p><li>설정 창을 연 채 노치로 연 Bag이 마우스를 빼거나 다른 곳을 눌러도 안 닫히던 문제</li><p><b>---</b></p></ul>]]></description>
+            <enclosure url="https://github.com/Seoiiidal/Dimple/releases/download/v2.3.0/Dimple-2.3.0.zip" length="12621222" type="application/octet-stream" sparkle:edSignature="bcs0k/dp4QXYhLuJx6OMkb+Qck5i85WUUAO64Z9q8HO1kZdfJ+t3iodBN5Zhml0hT8KomrUyZhvTkeWYb8XTDw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/Seoiiidal/Dimple/releases/download/v2.3.0/Dimple2030099-2030012.delta" sparkle:deltaFrom="2030012" length="292978" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="ko,Base" sparkle:edSignature="Mstds8GiewWLmx1Y3jjIJbDF0U+c7274oaPiF+h3Hfor+TotLNmQV8KvU9j1x5PpXgTP9nUQ6WnZD/Pqmu1dAw=="/>
+                <enclosure url="https://github.com/Seoiiidal/Dimple/releases/download/v2.3.0/Dimple2030099-2030011.delta" sparkle:deltaFrom="2030011" length="333634" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="ko,Base" sparkle:edSignature="ah6Th3NCf+2PItAS0MBEhbe8mi7hBC9E+T0q5rbUdvlbMuiHFBh6kKKi5lYGOy4ShYx8TA+2e5M4oazZOafkDA=="/>
+                <enclosure url="https://github.com/Seoiiidal/Dimple/releases/download/v2.3.0/Dimple2030099-2030010.delta" sparkle:deltaFrom="2030010" length="510854" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="ko,Base" sparkle:edSignature="dOXE0+C/cEsMjW/Kn+McALc/amHehaI5romZZE83gOFuRC+urSr5+ziqvuvsJa0uF6uuTxWoa/ngpacLOC2vDQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>2.3.0</title>
             <pubDate>Sat, 05 Dec 2026 04:14:12 +0900</pubDate>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:version>2030012</sparkle:version>
