@@ -4,6 +4,22 @@
         <title>Dimple</title>
         <item>
             <title>2.4.1</title>
+            <pubDate>Mon, 07 Dec 2026 13:02:33 +0900</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>2040102</sparkle:version>
+            <sparkle:shortVersionString>2.4.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul><h3>V2.4.1 Beta2 — 표시 방식 이름 고침</h3><p><b>버그 수정</b></p><li>다이나믹 아일랜드를 쓰는 동안 설정 › 모양 › 표시 방식의 &#x27;노치&#x27; 칸이 &#x27;아일랜드&#x27;로 바뀌어 보이던 문제를 고쳤어요 — 방식 이름은 늘 &#x27;노치 · 다이나믹 아일랜드&#x27;예요</li><h3>V2.4.1 Beta1 — 스크린샷 자동 복사 · 오디오 EQ가 Mac 편의로</h3><p><b>개선</b></p><li>스크린샷 자동 복사 · 오디오 EQ가 실험실을 마치고 **설정 › Mac 편의**로 옮겨졌어요. 처음에는 꺼져 있어요</li><li>스크린샷 자동 복사를 켜도 Dimple 미리보기(찍자마자 복사)는 꺼진 채로 시작해요 — 이때는 오른쪽 아래 macOS 미리보기가 사라진 뒤 복사돼요. 실험실에서 쓰던 분은 쓰던 값 그대로예요</li><li>가사 싱크 편집은 실험실에 그대로 있어요</li><li>설정 › 권한의 &#x27;시스템 오디오 녹음&#x27; 쓰임에 오디오 EQ를 적었어요</li></ul>]]></description>
+            <enclosure url="https://github.com/Seoiiidal/Dimple/releases/download/v2.4.1-b2/Dimple-2.4.1-b2.zip" length="12693081" type="application/octet-stream" sparkle:edSignature="e6gxCR7i2aT9/W94AqDLvrmiTV4mwFzO9S79qdhk9oGfUiQR+dX/Z/DbIYtokUN34mgRK342ye7gUtJkUVMGBQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/Seoiiidal/Dimple/releases/download/v2.4.1-b2/Dimple2040102-2040101.delta" sparkle:deltaFrom="2040101" length="332074" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="ko,Base" sparkle:edSignature="I+2FrQvzJHVnu5N9YoXcSg1O6yGHJtVVfRF+rJmBhgNGQw9j4WZGlwGpGENdGxh6OwIDiwCdtMHPwCWborOeDg=="/>
+                <enclosure url="https://github.com/Seoiiidal/Dimple/releases/download/v2.4.1-b2/Dimple2040102-2040003.delta" sparkle:deltaFrom="2040003" length="443654" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="ko,Base" sparkle:edSignature="3OuOUtqKox02GmaCmeHlYjReB7uPMfcgmskhwQSvQa2GqOtC/k4GyTKbgGLslFbyxI1evIOReXdznSMzso3pAw=="/>
+                <enclosure url="https://github.com/Seoiiidal/Dimple/releases/download/v2.4.1-b2/Dimple2040102-2040002.delta" sparkle:deltaFrom="2040002" length="714590" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="ko,Base" sparkle:edSignature="w2YLdudwd48E1SMrOfsrkAx4X4VBJ7+4DgeyxaM3LgHxqPcOac1lcZvH0xUTf5rSK1ImQJVPjKcgX72G+jUdDw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>2.4.1</title>
             <pubDate>Mon, 07 Dec 2026 12:48:57 +0900</pubDate>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:version>2040101</sparkle:version>
