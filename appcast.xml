@@ -4,6 +4,22 @@
         <title>Dimple</title>
         <item>
             <title>2.4.0</title>
+            <pubDate>Mon, 07 Dec 2026 12:28:37 +0900</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>2040003</sparkle:version>
+            <sparkle:shortVersionString>2.4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul><li>스위치 전부 보통 크기(`DimpleSwitch`), 체크박스 → 스위치 줄(`.dimpleLine`), 드롭다운 · 라디오 → 알약 메뉴(`CapsuleMenu`), 네모 세그먼트 → 알약 세그먼트(`CapsuleSegment`)</li><li>설정 아이콘 회색 제거 (회색 = 꺼짐 전용)</li><li>아일랜드: 앨범 아트 원 마스크(`AlbumArtShape`), 알약 `Capsule` 클립, 음악 여백 최소 3</li></ul>]]></description>
+            <enclosure url="https://github.com/Seoiiidal/Dimple/releases/download/v2.4.0-b3/Dimple-2.4.0-b3.zip" length="12690657" type="application/octet-stream" sparkle:edSignature="dNzDQNIFPsE8uMzep+TrVjO/uWDn3B5QbKmM9O0VG+7JsgkH96AIlwfsjjWATcCIGhmNvC1+bRQVSUhtRWlBCw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/Seoiiidal/Dimple/releases/download/v2.4.0-b3/Dimple2040003-2040002.delta" sparkle:deltaFrom="2040002" length="702386" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="ko,Base" sparkle:edSignature="iPpnsL4svkej5xNPgkAe+XSirr5bNbnfGTCkBilxZArJ0oXG0wlv9aiRNLt8LljTbpXBCqm7gFQ/KI8mAbkIDQ=="/>
+                <enclosure url="https://github.com/Seoiiidal/Dimple/releases/download/v2.4.0-b3/Dimple2040003-2040001.delta" sparkle:deltaFrom="2040001" length="1035154" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="ko,Base" sparkle:edSignature="haIJA5Q0SqyFfsa/FGMdKT7DN5NyFv7utlRxzd/QWUDWT1Nfyj2b8129GpzrF0XlgyywQw7Nl1X2dZbLTvl/Bw=="/>
+                <enclosure url="https://github.com/Seoiiidal/Dimple/releases/download/v2.4.0-b3/Dimple2040003-2030099.delta" sparkle:deltaFrom="2030099" length="1076334" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="ko,Base" sparkle:edSignature="7Ze1I1rBsmOPCPlDwezJA0Gwziqo64ZFQ8wZNvEIXY5lpmyUWxaOScslgW7y8m4LBdTTOXv/b7o2rMcgUb8ZDw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>2.4.0</title>
             <pubDate>Sun, 06 Dec 2026 01:54:56 +0900</pubDate>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:version>2040002</sparkle:version>
