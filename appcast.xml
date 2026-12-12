@@ -4,6 +4,22 @@
         <title>Dimple</title>
         <item>
             <title>2.5.0</title>
+            <pubDate>Sun, 13 Dec 2026 02:54:59 +0900</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>2050002</sparkle:version>
+            <sparkle:shortVersionString>2.5.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<ul><h3>V2.5.0 Beta2 — 노치 옆 알약</h3><p><b>새 기능</b></p><li>노치가 있는 MacBook에서 다이나믹 아일랜드를 고르면, 라이브 액티비티가 노치 오른쪽 ~ 메뉴 막대 아이콘 사이 빈칸에 넓은 알약으로 떠요 — 폭은 메뉴 막대 아이콘 자리에 맞춰 저절로 정해지고, 가운데에 곡 · 앱 이름이 보여요</li><li>설정 › 모양 › 노치 화면에서 &#x27;노치 그대로 · 노치 옆 알약&#x27;을 골라요. 빈칸이 좁으면 노치 그대로 보여요</li><li>알약이나 노치에 마우스를 올리면 퀵픽이, 누르면 Bag이 노치 아래에서 열려요</li><h3>V2.5.0 Beta1 — 재질 슬라이더 · 여백 상하 좌우 · 디자인 통일</h3><p><b>새 기능</b></p><li>테마가 슬라이더 하나가 됐어요 — 설정 › 모양 › 재질을 왼쪽으로 끌면 솔리드, 가운데는 서리 유리, 오른쪽은 맑은 글래스예요. 진하기 · 흐림이 함께 바뀌어요</li><li>색상(시스템 · 화이트 · 블랙)이 재질과 상관없이 적용돼요. 화이트를 글래스 쪽으로 두면 밝은 서리 유리에 검정 글자예요</li><li>라이브 액티비티 · 퀵픽 · Bag 여백을 상하 · 좌우 따로 골라요 — 설정 › 모양 › 크기 · 여백. 값은 실제 거리(pt)라 노치든 아일랜드든 같은 숫자면 같은 거리예요</li><p><b>개선</b></p><li>투명도 견본이 체크무늬 대신 작은 알약 미리보기예요 — 뒤 줄무늬를 가리는지 · 비치는지로 구분해요</li><li>아일랜드 알약 안 앨범 아트 · iPhone 앱 아이콘 · 둘째 아이콘이 모두 같은 크기의 원이에요. 노치에서도 iPhone 앱 아이콘이 앨범 아트와 같은 크기 · 모서리예요</li><li>알약 · 윙의 왼쪽 · 오른쪽 여백이 같아요</li><li>퀵픽 아래 둘째 액티비티 줄이 위 앨범 아트와 한 세로선에 맞춰지고, 앞 이미지 · 글자 크기가 한 단계로 정리됐어요</li><li>퀵픽 iPhone 카드의 [열기]가 다른 버튼과 같은 회색 캡슐이에요</li><li>흘러가는 제목의 가장자리 흐림이 12pt로 일정해져 첫 글자가 잘려 보이지 않아요</li></ul>]]></description>
+            <enclosure url="https://github.com/Seoiiidal/Dimple/releases/download/v2.5.0-b2/Dimple-2.5.0-b2.zip" length="12728594" type="application/octet-stream" sparkle:edSignature="iTXz0dDHejHJ/Kz/PR2ZYUDIQJDG9Xp36G7/lH0KM54qrBIRoNcGXBw9UgkX+asHIvbz4D4CUHDAhwMMnwvcBg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/Seoiiidal/Dimple/releases/download/v2.5.0-b2/Dimple2050002-2050001.delta" sparkle:deltaFrom="2050001" length="579530" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="ko,Base" sparkle:edSignature="wg+LgbKj7GoaRUEAaxA6LdLdAbCX1yCFqh4iW6xC07CgbMRZUPnRdcRUEGq73IpUKCHvbk+gzQWCmiKO9yLFAw=="/>
+                <enclosure url="https://github.com/Seoiiidal/Dimple/releases/download/v2.5.0-b2/Dimple2050002-2040105.delta" sparkle:deltaFrom="2040105" length="839790" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="ko,Base" sparkle:edSignature="RISxUSRlIlT2ZStsbW5m5j/7kVJKyvZ/faHoR9Q7GTuC4qTmJwwXUWitthnXWfCUUMRew2kAefBE1ES1N3zwAg=="/>
+                <enclosure url="https://github.com/Seoiiidal/Dimple/releases/download/v2.5.0-b2/Dimple2050002-2040104.delta" sparkle:deltaFrom="2040104" length="900066" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="ko,Base" sparkle:edSignature="BlsWgpQUFu+2rGQKzo0JdiXa/ujR8v1tSZiQek7jBNipLeAwB1w8s6NFL9Hqo13IUxK3zD5bCVlYe70XzxrDBg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>2.5.0</title>
             <pubDate>Sun, 13 Dec 2026 02:42:17 +0900</pubDate>
             <sparkle:channel>beta</sparkle:channel>
             <sparkle:version>2050001</sparkle:version>
